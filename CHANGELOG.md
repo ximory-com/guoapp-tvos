@@ -26,6 +26,10 @@
 - 修复播放一会后 tvOS 屏保自动弹出：mpv 不是 AVPlayer，系统不知道在播视频；
   播放时禁止系统空闲计时器，暂停 / 停止 / 切后台时恢复。
 
+## 2.50.15
+
+- 同步上游核心到 Xanerix/guoapp `b5f55f9`（fix(player): 修复 Android ExoPlayer 播放视频时自动息屏的问题）。本次仅更新 Go 核心（submodule 指针），tvOS 应用代码无改动。
+
 ## 2.50.14
 
 - 同步上游核心到 Xanerix/guoapp `ffc2b6d`（feat(player): 统一桌面播放器双键位与鼠标控制并改名为「控制」分组（#258））。本次仅更新 Go 核心（submodule 指针），tvOS 应用代码无改动。
