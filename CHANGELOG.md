@@ -26,6 +26,10 @@
 - 修复播放一会后 tvOS 屏保自动弹出：mpv 不是 AVPlayer，系统不知道在播视频；
   播放时禁止系统空闲计时器，暂停 / 停止 / 切后台时恢复。
 
+## 2.50.18
+
+- 同步上游核心到 Xanerix/guoapp `528ae30`（perf: 进一步优化全链路性能并修复并发落盘、缓存与播控状态问题）。本次仅更新 Go 核心（submodule 指针），tvOS 应用代码无改动。
+
 ## 2.50.17
 
 - 同步上游核心到 Xanerix/guoapp `00a8667`（ci(release): 合并发布工作流至 main，定时自动构建 pre-release 且手动可选发布类型）。本次仅更新 Go 核心（submodule 指针），tvOS 应用代码无改动。
